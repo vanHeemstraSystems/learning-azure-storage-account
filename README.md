@@ -1,2 +1,2 @@
-# learning-azure-storage-account
-Learning Azure Storage Account
+learning-azure-storage-account
+# Learning Azure Storage Account
